@@ -24,6 +24,7 @@
     <!-- Preview sheet -->
     <string name="preview_overview_more">Selengkapnya</string>
     <string name="preview_learners">%1$s pelajar</string>
+    <string name="empty_learning">Belum ada course. Jelajahi dulu.</string>
     <string name="cta_start">Mulai belajar</string>
     <string name="cta_continue">Lanjutkan belajar</string>
 

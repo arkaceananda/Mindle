@@ -95,7 +95,7 @@ fun AppShell(
                     isSignedIn = isSignedIn,
                     onCourseClick = { /* TODO: course preview */ },
                 )
-                ShellTab.MY_LEARNING -> MyLearningScreen()
+                ShellTab.MY_LEARNING -> MyLearningScreen(onCourseClick = { /* TODO: course preview */ })
                 ShellTab.PROFILE -> ProfileScreen(isSignedIn = isSignedIn, onSignOut = onSignOut)
             }
         }

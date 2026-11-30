@@ -88,6 +88,45 @@ object MockCourses {
         ),
     )
 
+    val myLearningInProgress: List<Course> = listOf(
+        Course(
+            id = "c3",
+            title = "Membangun Kebiasaan Belajar yang Bertahan",
+            creatorName = "Sari Dewi",
+            creatorReputation = 4.9,
+            durationMinutes = 20,
+            format = CourseFormat.ARTICLE,
+            learnerCount = 2310,
+            category = CourseCategory.GROWTH,
+            progressPercent = 45,
+        ),
+        Course(
+            id = "c1",
+            title = "Dasar-Dasar Python untuk Pemula",
+            creatorName = "Rina Putri",
+            creatorReputation = 4.8,
+            durationMinutes = 45,
+            format = CourseFormat.ARTICLE,
+            learnerCount = 1240,
+            category = CourseCategory.TECHNOLOGY,
+            progressPercent = 20,
+        ),
+    )
+
+    val myLearningCompleted: List<Course> = listOf(
+        Course(
+            id = "c5",
+            title = "Dasar Keuangan Pribadi untuk Mahasiswa",
+            creatorName = "Nadia Rahma",
+            creatorReputation = 4.5,
+            durationMinutes = 25,
+            format = CourseFormat.ARTICLE,
+            learnerCount = 1780,
+            category = CourseCategory.BUSINESS,
+            progressPercent = 100,
+        ),
+    )
+
     val previewData: Map<String, CoursePreviewData> = mapOf(
         "c1" to CoursePreviewData(
             overview = "Pelajari dasar-dasar Python dari nol: variabel, tipe data, percabangan, perulangan, fungsi, hingga struktur data dasar. Cocok untuk pemula yang belum pernah coding sebelumnya.",
